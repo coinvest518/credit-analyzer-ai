@@ -124,7 +124,7 @@ Enable3 validates requests based on the **server IP address**, not the domain. Y
 3. **Add API key to `.env.local`:**
 
 ```env
-TRUEPLAY_API_KEY=7f2fe04d-cdf8-4b96-9fa0-c14c0bb1e4ef
+TRUEPLAY_API_KEY=<YOUR_TRUEPLAY_API_KEY>
 ```
 
 4. **Start both servers:**
